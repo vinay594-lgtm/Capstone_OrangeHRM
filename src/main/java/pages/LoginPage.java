@@ -30,7 +30,6 @@ public class LoginPage {
 		
 		driver.findElement(password).clear();
 		driver.findElement(password).sendKeys(pass);
-		
 		driver.findElement(loginbtn).click();
 	}
 	

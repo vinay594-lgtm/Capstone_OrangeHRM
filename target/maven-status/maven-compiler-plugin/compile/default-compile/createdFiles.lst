@@ -1,5 +1,5 @@
-utils\ExcelUtils.class
 pages\ForgotpasswordPage.class
+utils\ExtendManager.class
 base\ConfigLoader.class
 pages\LoginPage.class
 pages\PIMPage.class

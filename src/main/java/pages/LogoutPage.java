@@ -34,6 +34,4 @@ public class LogoutPage {
 	        wait.until(ExpectedConditions.elementToBeClickable(logoutOption));
 	        logoutOption.click();
 	    }
-
-
 }

@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Surefire test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>26/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>22/4/0</td>
 </tr><tr>
-<td>Started on:</td><td>Thu Feb 12 09:07:36 IST 2026</td>
+<td>Started on:</td><td>Thu Feb 12 15:33:44 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>710 seconds (710800 ms)</td>
+<tr><td>Total time:</td><td>1378 seconds (1378168 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,127 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with valid username and password", "Login Module"</td>
+<td><div><pre>java.lang.AssertionError: Dashboard page is not displayed expected [true] but found [false]
+	at stepdefinitions.Loginsteps.user_should_be_navigated_to_dashboard(Loginsteps.java:57)
+	at ?.user should be navigated to dashboard(file:///C:/Users/HP/eclipse-workspace/OrangeHRM/src/test/resources/features/login.feature:7)
+... Removed 3 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace771832737", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace771832737'><pre>java.lang.AssertionError: Dashboard page is not displayed expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.Loginsteps.user_should_be_navigated_to_dashboard(Loginsteps.java:57)
+	at ?.user should be navigated to dashboard(file:///C:/Users/HP/eclipse-workspace/OrangeHRM/src/test/resources/features/login.feature:7)
+</pre></div></td>
+<td>30</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify session termination after logout", "Logout Module"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable, but the element was not visible.
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 144.0.3719.115, fedcm:accounts: true, goog:processID: 4148, ms:edgeOptions: {debuggerAddress: localhost:60323}, msedge: {msedgedriverVersion: 144.0.3719.115 (4ee501a4f64..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60323/devtoo..., se:cdpVersion: 144.0.3719.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c04a0e8eaa7b6677d22c8769c6968dce
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+	at pages.LogoutPage.clickLogout(LogoutPage.java:34)
+	at stepdefinitions.LogoutSteps.user_click_logout_option(LogoutSteps.java:27)
+	at ?.user click logout option(file:///C:/Users/HP/eclipse-workspace/OrangeHRM/src/test/resources/features/logout.feature:12)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1338109669", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1338109669'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable, but the element was not visible.
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 144.0.3719.115, fedcm:accounts: true, goog:processID: 4148, ms:edgeOptions: {debuggerAddress: localhost:60323}, msedge: {msedgedriverVersion: 144.0.3719.115 (4ee501a4f64..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60323/devtoo..., se:cdpVersion: 144.0.3719.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c04a0e8eaa7b6677d22c8769c6968dce
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+	at pages.LogoutPage.clickLogout(LogoutPage.java:34)
+	at stepdefinitions.LogoutSteps.user_click_logout_option(LogoutSteps.java:27)
+	at ?.user click logout option(file:///C:/Users/HP/eclipse-workspace/OrangeHRM/src/test/resources/features/logout.feature:12)
+</pre></div></td>
+<td>56</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Add a new employee", "PIM Module Management"</td>
+<td><div><pre>java.lang.AssertionError: Success toast not seen! expected [true] but found [false]
+	at stepdefinitions.PIMSteps.verify_success_message(PIMSteps.java:56)
+	at ?.a success message &quot;Successfully Saved&quot; should be displayed(file:///C:/Users/HP/eclipse-workspace/OrangeHRM/src/test/resources/features/pim.feature:11)
+... Removed 3 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace837508822", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace837508822'><pre>java.lang.AssertionError: Success toast not seen! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.PIMSteps.verify_success_message(PIMSteps.java:56)
+	at ?.a success message &quot;Successfully Saved&quot; should be displayed(file:///C:/Users/HP/eclipse-workspace/OrangeHRM/src/test/resources/features/pim.feature:11)
+</pre></div></td>
+<td>79</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search employee by ID", "PIM Module Management"</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@class=&apos;oxd-table-card&apos;][1]//div[@role=&apos;cell&apos;][2]//div[contains(text(),&apos;Jonny Lee&apos;)]&quot;}
+  (Session info: MicrosoftEdge=144.0.3719.115)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [d394b6b55bbf3ac3df57a371b711b905, findElement {value=//div[@class=&apos;oxd-table-card&apos;][1]//div[@role=&apos;cell&apos;][2]//div[contains(text(),&apos;Jonny Lee&apos;)], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 144.0.3719.115, fedcm:accounts: true, goog:processID: 30444, ms:edgeOptions: {debuggerAddress: localhost:59027}, msedge: {msedgedriverVersion: 144.0.3719.115 (4ee501a4f64..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59027/devtoo..., se:cdpVersion: 144.0.3719.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d394b6b55bbf3ac3df57a371b711b905
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+	at pages.PIMPage.isEmployeeInTable(PIMPage.java:149)
+	at stepdefinitions.PIMSteps.verify_record_in_table(PIMSteps.java:69)
+	at ?.the employee record for &quot;Jonny Lee&quot; should appear in the results table(file:///C:/Users/HP/eclipse-workspace/OrangeHRM/src/test/resources/features/pim.feature:15)
+</pre></div><a href='#' onClick='toggleBox("stack-trace132160494", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace132160494'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@class=&apos;oxd-table-card&apos;][1]//div[@role=&apos;cell&apos;][2]//div[contains(text(),&apos;Jonny Lee&apos;)]&quot;}
+  (Session info: MicrosoftEdge=144.0.3719.115)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [d394b6b55bbf3ac3df57a371b711b905, findElement {value=//div[@class=&apos;oxd-table-card&apos;][1]//div[@role=&apos;cell&apos;][2]//div[contains(text(),&apos;Jonny Lee&apos;)], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 144.0.3719.115, fedcm:accounts: true, goog:processID: 30444, ms:edgeOptions: {debuggerAddress: localhost:59027}, msedge: {msedgedriverVersion: 144.0.3719.115 (4ee501a4f64..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59027/devtoo..., se:cdpVersion: 144.0.3719.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d394b6b55bbf3ac3df57a371b711b905
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+	at pages.PIMPage.isEmployeeInTable(PIMPage.java:149)
+	at stepdefinitions.PIMSteps.verify_record_in_table(PIMSteps.java:69)
+	at ?.the employee record for &quot;Jonny Lee&quot; should appear in the results table(file:///C:/Users/HP/eclipse-workspace/OrangeHRM/src/test/resources/features/pim.feature:15)
+</pre></div></td>
+<td>118</td>
+<td>runners.TestRunner@393671df</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,135 +197,115 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Edit employee details", "PIM Module Management"</td>
-<td></td>
-<td>29</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Add a new user with valid details", "Admin Module"</td>
-<td></td>
-<td>29</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify success message after reset", "Forgot Password Module"</td>
-<td></td>
-<td>74</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Save and verify updated information", "My Info Module"</td>
-<td></td>
-<td>15</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify session termination after logout", "Logout Module"</td>
-<td></td>
-<td>19</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with invalid password", "Login Module"</td>
-<td></td>
-<td>12</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Reset password with valid username", "Forgot Password Module"</td>
-<td></td>
-<td>75</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search employee by ID", "PIM Module Management"</td>
-<td></td>
-<td>15</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Reset password with invalid username", "Forgot Password Module"</td>
 <td></td>
-<td>15</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify forgot password link navigation", "Forgot Password Module"</td>
-<td></td>
-<td>12</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Upload employee profile picture", "PIM Module Management"</td>
-<td></td>
-<td>47</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Edit existing user details", "Admin Module"</td>
-<td></td>
-<td>23</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Delete an existing user", "Admin Module"</td>
-<td></td>
-<td>40</td>
-<td>runners.TestRunner@35ef1869</td></tr>
+<td>17</td>
+<td>runners.TestRunner@393671df</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify logout functionality", "Logout Module"</td>
 <td></td>
-<td>20</td>
-<td>runners.TestRunner@35ef1869</td></tr>
+<td>68</td>
+<td>runners.TestRunner@393671df</td></tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with blank credentials", "Login Module"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Save and verify updated information", "My Info Module"</td>
 <td></td>
-<td>9</td>
-<td>runners.TestRunner@35ef1869</td></tr>
+<td>21</td>
+<td>runners.TestRunner@393671df</td></tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with valid username and password", "Login Module"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Edit existing user details", "Admin Module"</td>
 <td></td>
-<td>13</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Add a new employee", "PIM Module Management"</td>
-<td></td>
-<td>26</td>
-<td>runners.TestRunner@35ef1869</td></tr>
+<td>42</td>
+<td>runners.TestRunner@393671df</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with invalid username", "Login Module"</td>
 <td></td>
-<td>16</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search user by username", "Admin Module"</td>
-<td></td>
-<td>24</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Update contact details", "My Info Module"</td>
-<td></td>
-<td>20</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all UI elements on Login page", "Login Module"</td>
-<td></td>
-<td>13</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify My Info page access", "My Info Module"</td>
-<td></td>
-<td>17</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify error message for invalid login", "Login Module"</td>
-<td></td>
-<td>14</td>
-<td>runners.TestRunner@35ef1869</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Update personal details", "My Info Module"</td>
-<td></td>
-<td>23</td>
-<td>runners.TestRunner@35ef1869</td></tr>
+<td>39</td>
+<td>runners.TestRunner@393671df</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Admin page access after login", "Admin Module"</td>
 <td></td>
+<td>50</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify forgot password link navigation", "Forgot Password Module"</td>
+<td></td>
+<td>29</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify success message after reset", "Forgot Password Module"</td>
+<td></td>
 <td>22</td>
-<td>runners.TestRunner@35ef1869</td></tr>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with invalid password", "Login Module"</td>
+<td></td>
+<td>38</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with blank credentials", "Login Module"</td>
+<td></td>
+<td>23</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Edit employee details", "PIM Module Management"</td>
+<td></td>
+<td>156</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Delete an existing user", "Admin Module"</td>
+<td></td>
+<td>48</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all UI elements on Login page", "Login Module"</td>
+<td></td>
+<td>20</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Update personal details", "My Info Module"</td>
+<td></td>
+<td>27</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify My Info page access", "My Info Module"</td>
+<td></td>
+<td>30</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Add a new user with valid details", "Admin Module"</td>
+<td></td>
+<td>44</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify error message for invalid login", "Login Module"</td>
+<td></td>
+<td>36</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Upload employee profile picture", "PIM Module Management"</td>
+<td></td>
+<td>191</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Update contact details", "My Info Module"</td>
+<td></td>
+<td>25</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Reset password with valid username", "Forgot Password Module"</td>
+<td></td>
+<td>25</td>
+<td>runners.TestRunner@393671df</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search user by username", "Admin Module"</td>
+<td></td>
+<td>38</td>
+<td>runners.TestRunner@393671df</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Delete employee record", "PIM Module Management"</td>
 <td></td>
-<td>74</td>
-<td>runners.TestRunner@35ef1869</td></tr>
+<td>93</td>
+<td>runners.TestRunner@393671df</td></tr>
 </table><p>
 </body>
 </html>

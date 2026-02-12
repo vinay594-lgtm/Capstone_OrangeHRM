@@ -22,28 +22,21 @@ public class MyInfoPage {
     // My Info menu
     @FindBy(xpath = "//span[text()='My Info']")
     private WebElement myInfoMenu;
-
     // Personal Details fields
     @FindBy(xpath = "//input[@placeholder = 'First Name']")
     private WebElement firstName;
-
     @FindBy(xpath = "//input[@placeholder = 'Last Name']")
     private WebElement lastName;
-
     @FindBy(xpath = "//button[@type='submit']")
     private WebElement saveButton;
-
     // Contact Details tab
     @FindBy(xpath = "//a[contains(@href,'contactDetails')]")
     private WebElement contactDetailsTab;
-
     @FindBy(xpath = "(//input[@class='oxd-input oxd-input--active'])[4]")
     WebElement city;
     @FindBy(xpath = "(//input[@class='oxd-input oxd-input--active'])[5]") WebElement state;
-
     @FindBy(xpath = "//span[@class='oxd-userdropdown-tab']")
     private WebElement profileDropdown;
-
     @FindBy(xpath = "//a[text()='Logout']")
     private WebElement logoutLink;
     // Actions

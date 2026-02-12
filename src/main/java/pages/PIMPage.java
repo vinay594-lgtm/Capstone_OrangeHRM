@@ -30,7 +30,7 @@ public class PIMPage {
     private By tableRow = By.className("oxd-table-card");
     private By editBtn = By.xpath("(//button[@type='button'])[6]");
     private By successToast = By.xpath("//p[contains(@class,'oxd-text--toast-message')]");
-    private By deleteIcon = By.xpath("(//button[@type='button'])[7]");  // More specific
+    private By deleteIcon = By.xpath("(//button[@type='button'])[7]");
     private By confirmDeleteBtn = By.xpath("//button[text()=' Yes, Delete ']");
     private By noRecordsMsg = By.xpath("//span[text()='No Records Found']");
     private By photoUploadTrigger = By.xpath("//img[@class='employee-image']");
