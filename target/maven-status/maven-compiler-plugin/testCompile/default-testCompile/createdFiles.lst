@@ -1,0 +1,8 @@
+stepdefinitions\Hooks.class
+stepdefinitions\PIMSteps.class
+runners\TestRunner.class
+stepdefinitions\ForgotPasswordSteps.class
+stepdefinitions\LogoutSteps.class
+stepdefinitions\MyInfoSteps.class
+stepdefinitions\Loginsteps.class
+stepdefinitions\AdminSteps.class
